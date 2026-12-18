@@ -9,28 +9,28 @@
 class Loop < Formula
   desc "Terminal coding agent — multi-provider, fast, native TUI"
   homepage "https://github.com/notshekhar/loop"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/notshekhar/loop/releases/download/v#{version}/loop-darwin-arm64.tar.gz"
-      sha256 "587564f60fc01b11b336f5318e76cc82f8bcc408833edf0ae81dc5fa8dec30d5"
+      sha256 "71fe08b69748ffab2694774f1000753f6859d9189e46e0205d8fa0d507de12f3"
     end
     on_intel do
       url "https://github.com/notshekhar/loop/releases/download/v#{version}/loop-darwin-x64.tar.gz"
-      sha256 "49bd50d139fd66c958e454f82edc83ab167c162fe1b954b686fe0063429198df"
+      sha256 "3f5ddc96164bdbc2dcd09ca824bb3e2a03ac35417ceac32e86779d896545e838"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/notshekhar/loop/releases/download/v#{version}/loop-linux-arm64.tar.gz"
-      sha256 "32db615af638aca5a75fbb7c4232d5d0ff01eeeeb0611220d40272c5a6484dc7"
+      sha256 "9c438d658a07f9f835005087ab13da52259c396dd334d66040a0b2adebd584c8"
     end
     on_intel do
       url "https://github.com/notshekhar/loop/releases/download/v#{version}/loop-linux-x64.tar.gz"
-      sha256 "fbd2b1f4156e202fbc33ac636019559513ba78a64539214a1a1afdc83c0a9127"
+      sha256 "b064e88e635b6d4a6003a312de836f8ff0999dda598a19a996b48b6fb0054615"
     end
   end
 
